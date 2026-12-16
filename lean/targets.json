@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-165533-618C-AdmissibleSequenceMinimumLargestTermAsymptotic",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "0dda50def4a44b421c23c88a94d6ec78ab99efb1f3c9cd641a4215e5c75c2bc3",
+      "source": {
+        "revision": "98c22a72aaa31924527ba9ae00978a7360ecab0a",
+        "path": "README.md",
+        "sha256": "a4face790ec62154c1d98f996edfb8ff71005a9ebc2043600c482c101301ac6b",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Printed page 108, Section 6, item 5, the definition before equation 5 and the conjecture in the paragraph immediately after it.",
+        "prior_credit": "Erdős credits P. D. T. A. Elliott with studying the underlying extremal problem and names Davenport when discussing the bounds. The modern Erdős Problems entry corrects the reported bounds and credits Elliott with the corrected lower bound."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each positive integer $k$, let $A(k)=\\min a_k$, where the minimum ranges over all admissible sequences of length $k$. The conjecture is that $$A(k)\\sim k\\log k\\quad(k\\to\\infty).$$",
+          "title": "Erdős’s asymptotic conjecture on the least possible largest term of admissible sequences",
+          "value": "Formalize Erdős’s prediction for the leading term of the least possible largest element of an admissible sequence."
+        },
+        "zh": {
+          "statement": "对每个正整数 $k$，设 $A(k)=\\min a_k$，其中最小值在所有长度为 $k$ 的可容许序列中取得。猜想是 $$A(k)\\sim k\\log k\\quad(k\\to\\infty).$$",
+          "title": "埃尔德什关于可容许序列末项最小值的渐近猜想",
+          "value": "把埃尔德什对可容许序列末项最小值的主项猜测写成可证明或否证的精确命题。"
+        }
+      }
+    }
+  }
 }
